@@ -1,0 +1,35 @@
+#Question16_A_HL
+#Enter your name here:Ellie
+
+print("Welcome to my feedback tracker")
+
+ratings = [] 
+count = 0
+
+while count < 5: 
+    
+    while True:
+        rating = input("Enter a rating 1–5: ").strip()
+        if rating.isdigit() and 1 <= int(rating) <= 5:
+            ratings.append(int(rating))
+            count += 1
+            break 
+        else:
+            print("Please enter a rating between 1 - 5.")
+ 
+
+print("The list of ratings is:", ratings)
+
+avrage = sum(ratings) / len(ratings)
+print("The avrage rating of list was:",avrage)
+
+
+count = ratings.count(5)
+
+
+
+print("The number of 5 star ratings was:",count)
+
+ratings.sort(reverse=True)
+
+print("The ratings list sorted from largest to smallest:", ratings)

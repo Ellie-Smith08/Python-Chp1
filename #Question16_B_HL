@@ -1,0 +1,26 @@
+#Enter your name here:Ellie
+
+negative_reviews = []   
+positive_reviews = []  
+
+count = 0
+while count < 5:
+    rating = input("Please enter a rating between 1 - 5: ")
+    rating = int(rating)  # convert to integer
+    
+    
+    if 1 <= rating <= 2:
+        negative_reviews.append(rating)
+    else: 
+        positive_reviews.append(rating)
+    
+    count += 1
+
+
+stop = input("Type 'done' to stop: ").strip().lower()
+if stop == "done":
+    print("Done.")
+
+
+print("Negative reviews are:", negative_reviews)
+print("Positive reviews are:", positive_reviews)
